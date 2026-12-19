@@ -15,3 +15,4 @@ code and exercise solutions.
 
 | Section | Topic | Date finished | Notes |
 |---------|-------|---------------|-------|
+| 1 | Front-End Web Development | | In progress |
