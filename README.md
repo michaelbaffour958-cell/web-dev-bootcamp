@@ -16,6 +16,7 @@ code and exercise solutions.
 | Section | Topic | Date finished | Status |
 |---------|-------|---------------|--------|
 | 1 | Front-End Web Development | 2026-12-21 | Done |
+| 2 | Introduction to HTML | | In progress |
 
 ## Section 1: Front-End Web Development
 
@@ -28,7 +29,7 @@ code and exercise solutions.
 - [x] 7. How to Get the Most Out of the Course
 - [x] 8. How to Get Help When You're Stuck
 - [x] 9. Pathfinder
-| 2 | Introduction to HTML | | In progress |
+
 ## Section 2: Introduction to HTML
 
 - [x] 10. A Note About 2023 Course Updates
