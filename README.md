@@ -28,3 +28,14 @@ code and exercise solutions.
 - [x] 7. How to Get the Most Out of the Course
 - [x] 8. How to Get Help When You're Stuck
 - [x] 9. Pathfinder
+| 2 | Introduction to HTML | | In progress |
+## Section 2: Introduction to HTML
+
+- [x] 10. A Note About 2023 Course Updates
+- [x] 11. What is HTML?
+- [x] 12. How to Download the Course Resources
+- [ ] 13. HTML Heading Elements
+- [ ] 14. HTML Paragraph Elements
+- [ ] 15. Self Closing Tags
+- [ ] 16. [Project] Movie Ranking
+- [ ] 17. How to Ace this Course
