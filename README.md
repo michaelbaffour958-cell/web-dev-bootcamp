@@ -35,8 +35,8 @@ code and exercise solutions.
 - [x] 10. A Note About 2023 Course Updates
 - [x] 11. What is HTML?
 - [x] 12. How to Download the Course Resources
-- [ ] 13. HTML Heading Elements
-- [ ] 14. HTML Paragraph Elements
+- [x] 13. HTML Heading Elements
+- [x] 14. HTML Paragraph Elements
 - [ ] 15. Self Closing Tags
 - [ ] 16. [Project] Movie Ranking
 - [ ] 17. How to Ace this Course
