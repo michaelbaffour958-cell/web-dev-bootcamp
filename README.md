@@ -16,7 +16,8 @@ code and exercise solutions.
 | Section | Topic | Date finished | Status |
 |---------|-------|---------------|--------|
 | 1 | Front-End Web Development | 2026-12-21 | Done |
-| 2 | Introduction to HTML | | In progress |
+| 2 | Introduction to HTML | | 2026-12-23 | Done |
+| 3 | Intermediate HTML | | In progress |
 
 ## Section 1: Front-End Web Development
 
@@ -37,6 +38,16 @@ code and exercise solutions.
 - [x] 12. How to Download the Course Resources
 - [x] 13. HTML Heading Elements
 - [x] 14. HTML Paragraph Elements
-- [ ] 15. Self Closing Tags
-- [ ] 16. [Project] Movie Ranking
-- [ ] 17. How to Ace this Course
+- [x] 15. Self Closing Tags
+- [x] 16. [Project] Movie Ranking
+- [x] 17. How to Ace this Course
+
+## Section 3: Intermediate HTML
+
+- [ ] 18. The List Element
+- [ ] 19. Nesting and Indentation
+- [ ] 20. Anchor Elements
+- [ ] 21. Image Elements
+- [ ] 22. [Project] Birthday Invite
+- [ ] 23. Tip from Angela - Habit Building with the Calendar Trick
+- [ ] 24. Get Access to the Monthly App Brewery Newsletter
