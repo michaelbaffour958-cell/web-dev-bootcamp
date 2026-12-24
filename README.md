@@ -16,7 +16,7 @@ code and exercise solutions.
 | Section | Topic | Date finished | Status |
 |---------|-------|---------------|--------|
 | 1 | Front-End Web Development | 2026-12-21 | Done |
-| 2 | Introduction to HTML | | 2026-12-23 | Done |
+| 2 | Introduction to HTML |  2026-12-23 | Done |
 | 3 | Intermediate HTML | | In progress |
 
 ## Section 1: Front-End Web Development
