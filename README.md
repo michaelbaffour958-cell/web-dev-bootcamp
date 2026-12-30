@@ -17,7 +17,8 @@ code and exercise solutions.
 |---------|-------|---------------|--------|
 | 1 | Front-End Web Development | 2026-12-21 | Done |
 | 2 | Introduction to HTML |  2026-12-23 | Done |
-| 3 | Intermediate HTML | | In progress |
+| 3 | Intermediate HTML  | 2026-12-30 | Done |
+| 4 | Multi-Page Websites | | In progress |
 
 ## Section 1: Front-End Web Development
 
@@ -44,10 +45,20 @@ code and exercise solutions.
 
 ## Section 3: Intermediate HTML
 
-- [ ] 18. The List Element
-- [ ] 19. Nesting and Indentation
-- [ ] 20. Anchor Elements
-- [ ] 21. Image Elements
-- [ ] 22. [Project] Birthday Invite
-- [ ] 23. Tip from Angela - Habit Building with the Calendar Trick
-- [ ] 24. Get Access to the Monthly App Brewery Newsletter
+- [x] 18. The List Element
+- [x] 19. Nesting and Indentation
+- [x] 20. Anchor Elements
+- [x] 21. Image Elements
+- [x] 22. [Project] Birthday Invite
+- [x] 23. Tip from Angela - Habit Building with the Calendar Trick
+- [x] 24. Get Access to the Monthly App Brewery Newsletter
+
+## Section 4: Multi-Page Websites
+
+- [ ] 25. Computer File Paths
+- [ ] 26. What are Webpages?
+- [ ] 27. The HTML Boilerplate
+- [ ] 28. [Project] Portfolio Website
+- [ ] 29. How to Host Your Website for Free with GitHub
+- [ ] 30. Introduction to Capstone Projects
+- [ ] 31. Instructions for Capstone Project 1 - Online Resume
