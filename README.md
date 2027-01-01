@@ -55,6 +55,7 @@ code and exercise solutions.
 
 ## Section 4: Multi-Page Websites
 
+- [x] 23. Tip from Angela - Habit Building with the Calendar Trick
 - [ ] 25. Computer File Paths
 - [ ] 26. What are Webpages?
 - [ ] 27. The HTML Boilerplate
